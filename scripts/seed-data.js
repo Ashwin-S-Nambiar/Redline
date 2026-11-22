@@ -676,4 +676,50 @@ export const releases = [
     notes:
       'This version lives on the v3 branch. The earlier sites remain on v1 and v2.',
   },
+  {
+    project: 'portfolio',
+    version: '3.2',
+    date: '2026-11-22',
+    title: 'Thoughtful Engineering, with Microdose and Loka',
+    commits: [
+      'e85438f',
+      '32e6d80',
+      '7c1d607',
+      '2b16417',
+      'fdf588e',
+      '7506082',
+      '960179b',
+      '0d903d1',
+    ],
+    changes: [
+      C(
+        'My current role is founding front-end engineer at Thoughtful Engineering, with its mark in the opening paragraph and the work history.',
+      ),
+      A(
+        'Microdose and Loka, the two products I work on there, each with a clip, a phone clip, screenshots, closer looks and a story.',
+      ),
+      C(
+        'The opening paragraph lets a company name wrap after its first word, so it stays balanced from small phones to 2560px.',
+      ),
+      C('The résumé, its PDF and the Eras lab follow the new role.'),
+      F('Projects without a public repo no longer show a source code button.'),
+      C('Twiggle Labs links to its new site.'),
+    ],
+  },
+  {
+    project: 'inspect',
+    version: '3.1',
+    date: '2026-11-22',
+    title: 'Microdose and Loka',
+    commits: ['0d5010b', '6b9fd69', '6a319ba', '01ce6a9'],
+    changes: [
+      A(
+        'Write-ups on Microdose and Loka, the two products I work on at Thoughtful Engineering.',
+      ),
+      A("An annotated figure of Loka's iPhone app."),
+      A(
+        'A section in the portfolio write-up on keeping the opening paragraph balanced with a longer company name.',
+      ),
+    ],
+  },
 ];
