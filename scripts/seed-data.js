@@ -116,7 +116,7 @@ export const projects = [
       'A gentle medicine reminder for iPhone and Android. Reminders follow your meals and bedtime, and everything stays on your phone.',
     url: 'https://tend.ashwin.co.in',
     repo: gh('Tend'),
-    note: '',
+    note: note('Tend'),
   },
 ].map((p, order) => ({ formerly: [], ...p, order }));
 
@@ -894,6 +894,17 @@ export const releases = [
     ],
   },
   {
+    project: 'portfolio',
+    version: '3.5',
+    date: '2026-12-26',
+    title: 'Kite and Tend',
+    commits: ['d6d5995', '26fe094', '4cd3ce3', '6009d40', 'ca1305a'],
+    changes: [
+      A('Pages for Kite and Tend, here and on v2, with new clips and figures.'),
+      C("Loka's iPhone screens sit in device frames, like the rest."),
+    ],
+  },
+  {
     project: 'inspect',
     version: '3.2',
     date: '2026-12-26',
@@ -908,6 +919,17 @@ export const releases = [
         "The Loka write-up covers the move to a tabbed app and links to Loka's open source repo.",
       ),
       A('A last updated date at the end of posts that were revised.'),
+    ],
+  },
+  {
+    project: 'inspect',
+    version: '3.3',
+    date: '2026-12-26',
+    title: 'Kite, Tend and new thumbnails',
+    commits: ['55faa84', '6655b9d', 'eb23d9c', '73943e5'],
+    changes: [
+      A('Write-ups on Kite and Tend.'),
+      C('Loka, Microdose and Thoughtful Engineering have new thumbnails.'),
     ],
   },
   {
