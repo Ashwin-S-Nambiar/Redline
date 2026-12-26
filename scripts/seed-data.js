@@ -98,6 +98,26 @@ export const projects = [
     repo: gh('portfolio'),
     note: note('portfolio'),
   },
+  {
+    slug: 'kite',
+    name: 'Kite',
+    formerly: ['Markdown Editor'],
+    blurb:
+      'Race through Wikipedia from checkpoint to checkpoint, using only the links inside each article, in as few clicks as you can.',
+    url: 'https://kite.ashwin.co.in',
+    repo: gh('Kite'),
+    note: '',
+  },
+  {
+    slug: 'tend',
+    name: 'Tend',
+    formerly: ['Component Library'],
+    blurb:
+      'A gentle medicine reminder for Android. Reminders follow your meals and bedtime, and everything stays on your phone.',
+    url: 'https://tend.ashwin.co.in',
+    repo: gh('Tend'),
+    note: '',
+  },
 ].map((p, order) => ({ formerly: [], ...p, order }));
 
 const A = (text) => ({ kind: 'added', text });
@@ -720,6 +740,266 @@ export const releases = [
       A(
         'A section in the portfolio write-up on keeping the opening paragraph balanced with a longer company name.',
       ),
+    ],
+  },
+  {
+    project: 'redline',
+    version: '2.1',
+    date: '2026-10-03',
+    title: 'A share card for every revision',
+    commits: ['0487c1b', '04eb130'],
+    changes: [
+      A(
+        'Links to a project or a revision show a card of their own when shared, with its name and version.',
+      ),
+      C('Each project links to its write-up on Inspect.'),
+    ],
+  },
+  {
+    project: 'fandeck',
+    version: '2.1',
+    date: '2026-10-03',
+    title: 'Shared palettes show their colors',
+    commits: ['217369a'],
+    changes: [
+      A('A shared palette link gets a preview image made from its own colors.'),
+    ],
+  },
+  {
+    project: 'stampbook',
+    version: '2.2',
+    date: '2026-10-03',
+    title: 'Ready from the first paint',
+    commits: ['141af88', 'ebbd7fa'],
+    changes: [
+      C(
+        'The header, footer and paper appear before any script loads, and a reload keeps your stamps in view.',
+      ),
+      A('Map tiles you have already seen are kept, so a reload reuses them.'),
+      C(
+        'The photos in the three starter trips load when you open one, so they no longer hold up the map.',
+      ),
+    ],
+  },
+  {
+    project: 'inspect',
+    version: '3.0.2',
+    date: '2026-10-07',
+    title: 'Project write-ups and notes',
+    commits: ['5c896a6', 'c86cdd1', '0e937be', '11e7a1b', '62261ed'],
+    changes: [
+      C(
+        'Posts are split in two: a write-up tells the story of a whole project, and a note covers one part of it.',
+      ),
+      A(
+        'Write-ups on MovieVault, Redline, QuizzMe, Tenzies, Stampbook, Pasteup, Fandeck, Chit, Inspect and the portfolio.',
+      ),
+      A(
+        'A device switch that shows the same screen on an iPhone, an iPad and a desktop.',
+      ),
+      A('Two clips of the same move, compared under one divider.'),
+      A(
+        'A contents bar on phones and tablets that names the section you are in.',
+      ),
+    ],
+  },
+  {
+    project: 'portfolio',
+    version: '3.1.2',
+    date: '2026-10-12',
+    title: 'ashwin.co.in, now playing and a résumé',
+    commits: ['91cf262', '237d04f', 'a9af149', '6d868bb', 'c55b08c'],
+    changes: [
+      C(
+        'This version moved to ashwin.co.in. The last one is at v2.ashwin.co.in.',
+      ),
+      A(
+        'A line on the home page with what I last played on Spotify and last watched on Simkl.',
+      ),
+      A('A résumé page, with the PDF to download.'),
+      A('Links to v1 and v2 in the footer.'),
+    ],
+  },
+  {
+    project: 'movievault',
+    version: '2.3',
+    date: '2026-10-14',
+    title: 'Straight to TMDB, and a move to Cloudflare',
+    commits: ['58d55ae', '77b541b', '87116cd', '3b0351c'],
+    changes: [
+      C(
+        'Outside India the app calls TMDB directly. In India, where most providers block it, requests still go through the proxy.',
+      ),
+      C('If one route to TMDB fails, the app tries the other.'),
+      C('Hosting moved from Vercel to Cloudflare Pages.'),
+      F('Images no longer flash before they fade in.'),
+    ],
+  },
+  {
+    project: 'portfolio',
+    version: '3.1.3',
+    date: '2026-11-10',
+    title: 'Labs you can paste and run',
+    commits: ['9378d68', '4759cb2', '872158b', '21c9bad', '8bbd2cf'],
+    changes: [
+      A(
+        'The code in a lab is now everything it needs: the component, its styles and an example, with steps to install it.',
+      ),
+      A(
+        'Three labs from my work on Microdose: Micro, Flow Run and Studio on iPhone.',
+      ),
+      A('Surface Studies and Dot Navigation.'),
+      F('Images and clips no longer flash when a page reloads.'),
+    ],
+  },
+  {
+    project: 'portfolio',
+    version: '3.3',
+    date: '2026-12-23',
+    title: 'Labs on an endless canvas',
+    commits: ['0b7ec9d', 'eb5b35f', '522332a'],
+    changes: [
+      A(
+        'The labs sit on a canvas that repeats in every direction. Drag, scroll, swipe or use the arrow keys, or pick one from the index.',
+      ),
+      A(
+        'Seven labs taken from my projects: Pip, OKLCH Picker, Course Map, Dice on Felt, Passport Stamps, Film Case and Avatar Picker.',
+      ),
+      A(
+        'Pages for the manifesto and the Thoughtful Engineering site, both made at the studio.',
+      ),
+      R('Ten generic labs, including Liquid Glass and Command Palette.'),
+    ],
+  },
+  {
+    project: 'portfolio',
+    version: '3.4',
+    date: '2026-12-25',
+    title: 'A song and a show, built from bricks',
+    commits: ['f746be3', '45ce918', '7765f3d', 'c37eb7a', 'a043eb8', '1242135'],
+    changes: [
+      C(
+        'Last played and last watched are toy bricks. Press one and it comes apart and rebuilds with the details inside.',
+      ),
+      F(
+        'Those details open on touch screens too. Before, they needed a hover.',
+      ),
+      C(
+        'The home page fits one screen on phones and tablets, with the reel in a single straight row.',
+      ),
+      C(
+        'A shorter introduction, with lines that come out even on every screen.',
+      ),
+      A('The new home page in the Eras lab, and tablet shots for its stops.'),
+    ],
+  },
+  {
+    project: 'inspect',
+    version: '3.2',
+    date: '2026-12-25',
+    title: 'Clips at normal speed',
+    commits: ['b582562', 'db51125', '19e9198', '17093be', 'f7a21fa'],
+    changes: [
+      C(
+        'Clips play at normal speed, and the fast ones have a slow motion button.',
+      ),
+      A('Write-ups on the manifesto and the Thoughtful Engineering site.'),
+      C(
+        "The Loka write-up covers the move to a tabbed app and links to Loka's open source repo.",
+      ),
+      A('A last updated date at the end of posts that were revised.'),
+    ],
+  },
+  {
+    project: 'kite',
+    version: '1.0',
+    date: '2024-09-23',
+    title: 'The first version, as Markdown Editor',
+    commits: ['459fb70'],
+    changes: [
+      A(
+        'A notes sidebar and a Markdown editor, with the notes saved in Firebase.',
+      ),
+    ],
+  },
+  {
+    project: 'kite',
+    version: '2.0',
+    date: '2026-10-07',
+    title: 'Markdown Editor is now Kite',
+    commits: ['2069341', '318673c'],
+    changes: [
+      A(
+        'A race through Wikipedia: a start, two checkpoints and a finish, moving only by the links inside each article.',
+      ),
+      A(
+        'The same course for everyone each day, and new ones whenever you like.',
+      ),
+      A('A timed run: ten minutes, five checkpoints, in any order.'),
+      A(
+        'The shortest route for every leg, shown beside yours when you finish.',
+      ),
+      A('Your card as a link, so a friend can race the same course.'),
+      R('The Markdown editor.'),
+    ],
+  },
+  {
+    project: 'kite',
+    version: '2.1',
+    date: '2026-10-10',
+    title: 'Quicker between articles',
+    commits: ['f835314', 'd03c23c', '1f65068'],
+    changes: [
+      C(
+        'Articles are remembered for the session and can load ahead when you point at a link.',
+      ),
+      A('A game menu to save and leave, restart or quit.'),
+      C('Link previews show a short summary and stay clear of the link.'),
+      C('New sounds for buttons and for moving between articles.'),
+      C('The map and the article keep the same layout from start to finish.'),
+    ],
+  },
+  {
+    project: 'tend',
+    version: '0.1',
+    date: '2024-11-08',
+    title: 'The first version, as Component Library',
+    commits: ['ce29e8b'],
+    changes: [
+      A('Badges, banners, cards, testimonials and tooltips, built in React.'),
+    ],
+  },
+  {
+    project: 'tend',
+    version: '1.0',
+    date: '2026-10-19',
+    title: 'Component Library is now Tend, for Android',
+    commits: ['7664506', '6d2853b', '3063aed'],
+    changes: [
+      A(
+        'Medicine reminders on the minute, tied to waking, meals or bedtime, with a follow-up if nothing is logged.',
+      ),
+      A('Taken, Snooze and Skip right from the notification.'),
+      A(
+        'Every kind of medicine, with flexible schedules and different doses at different times.',
+      ),
+      A('Refill warnings, home-screen widgets and a backup you can restore.'),
+      A('No account and no server. Nothing leaves the phone.'),
+      R('The component library.'),
+    ],
+  },
+  {
+    project: 'tend',
+    version: '1.0.1',
+    date: '2026-10-20',
+    title: 'A tidier night screen',
+    commits: ['eabffdf', '141692b'],
+    changes: [
+      C("The night screen's tab bar matches the sky, in the light theme too."),
+      F(
+        'Status bar icons stay readable after switching between light and dark.',
+      ),
+      C('Restore opens a Tend backup file directly.'),
     ],
   },
 ];
