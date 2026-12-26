@@ -1054,4 +1054,17 @@ export const releases = [
       C('A shorter start, and a quicker one on iPhone.'),
     ],
   },
+  {
+    project: 'tend',
+    version: '1.1.1',
+    date: '2026-12-26',
+    title: 'Easier to read at night and on small phones',
+    commits: ['824203e', 'b503f47', 'b5220be', '813deb6'],
+    changes: [
+      C("Shorter messages after you log a dose, so the medicine's name fits."),
+      C("The dose sheet is only as tall as what's in it."),
+      F('Text, tabs and buttons stay readable in the dark and at night.'),
+      F('Large text and small phones no longer cut off or squash buttons.'),
+    ],
+  },
 ];
