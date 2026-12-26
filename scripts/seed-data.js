@@ -106,14 +106,14 @@ export const projects = [
       'Race through Wikipedia from checkpoint to checkpoint, using only the links inside each article, in as few clicks as you can.',
     url: 'https://kite.ashwin.co.in',
     repo: gh('Kite'),
-    note: '',
+    note: note('Kite'),
   },
   {
     slug: 'tend',
     name: 'Tend',
     formerly: ['Component Library'],
     blurb:
-      'A gentle medicine reminder for Android. Reminders follow your meals and bedtime, and everything stays on your phone.',
+      'A gentle medicine reminder for iPhone and Android. Reminders follow your meals and bedtime, and everything stays on your phone.',
     url: 'https://tend.ashwin.co.in',
     repo: gh('Tend'),
     note: '',
@@ -960,6 +960,18 @@ export const releases = [
     ],
   },
   {
+    project: 'kite',
+    version: '2.2',
+    date: '2026-12-26',
+    title: 'Missed days and best runs',
+    commits: ['779a0ae'],
+    changes: [
+      A('Play a day you missed this week.'),
+      A('Your best run on a course is kept.'),
+      C('Buttons and labels stay on one line on every screen.'),
+    ],
+  },
+  {
     project: 'tend',
     version: '0.1',
     date: '2024-11-08',
@@ -1000,6 +1012,24 @@ export const releases = [
         'Status bar icons stay readable after switching between light and dark.',
       ),
       C('Restore opens a Tend backup file directly.'),
+    ],
+  },
+  {
+    project: 'tend',
+    version: '1.1.0',
+    date: '2026-12-26',
+    title: 'Tend for iPhone and iPad',
+    commits: ['3d74b81', '93a12dd', '317cd62', 'be9918b', '9d797cd'],
+    changes: [
+      A(
+        'An iPhone and iPad app in SwiftUI, with the same features and backups that open on either.',
+      ),
+      A(
+        'Log a late dose for now or for when it was due, and sort out the ones you never logged.',
+      ),
+      A('History by day, week, month or any two dates.'),
+      C('Layouts that use the whole screen on tablets.'),
+      C('A shorter start, and a quicker one on iPhone.'),
     ],
   },
 ];
