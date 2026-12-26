@@ -896,7 +896,7 @@ export const releases = [
   {
     project: 'inspect',
     version: '3.2',
-    date: '2026-12-25',
+    date: '2026-12-26',
     title: 'Clips at normal speed',
     commits: ['b582562', 'db51125', '19e9198', '17093be', 'f7a21fa'],
     changes: [
