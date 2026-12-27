@@ -2,7 +2,7 @@ export default function manifest() {
   return {
     name: 'Redline',
     short_name: 'Redline',
-    description: 'What changed in everything Ashwin builds',
+    description: 'Selected changes across Ashwin’s projects',
     start_url: '/',
     display: 'standalone',
     background_color: '#e7eae3',

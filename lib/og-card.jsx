@@ -166,7 +166,7 @@ export function RevisionCard({ project, release, icon, projectPage = false }) {
           >
             <span>
               {clip(
-                `${project.slug.toUpperCase()} / ${release?.version ?? '—'}`,
+                `${project.slug.toUpperCase()}${release ? ` / ${release.version}` : ''}`,
                 31,
               )}
             </span>
@@ -195,7 +195,7 @@ export function RevisionCard({ project, release, icon, projectPage = false }) {
               release?.changes ?? [
                 {
                   kind: 'changed',
-                  text: 'New revisions will appear here as this project develops.',
+                  text: 'Nothing recorded for this project yet.',
                 },
               ]
             )
