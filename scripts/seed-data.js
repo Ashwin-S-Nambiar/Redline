@@ -898,9 +898,9 @@ export const releases = [
     version: '3.5',
     date: '2026-12-26',
     title: 'Kite and Tend',
-    commits: ['d6d5995', '26fe094', '4cd3ce3', '6009d40', 'ca1305a'],
+    commits: ['d6d5995', '26fe094', '4cd3ce3'],
     changes: [
-      A('Pages for Kite and Tend, here and on v2, with new clips and figures.'),
+      A('Pages for Kite and Tend, with new clips and figures.'),
       C("Loka's iPhone screens sit in device frames, like the rest."),
     ],
   },
