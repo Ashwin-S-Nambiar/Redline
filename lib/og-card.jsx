@@ -97,8 +97,8 @@ export function RevisionCard({ project, release, icon, projectPage = false }) {
           }}
         >
           {projectPage
-            ? `${project.count} SELECTED REVISIONS`
-            : `REVISION ${release.rev} · ${formatDate(release.date).toUpperCase()}`}
+            ? `${project.count} selected ${project.count === 1 ? 'revision' : 'revisions'}`
+            : `Revision ${release.rev} · ${formatDate(release.date)}`}
         </div>
         <div
           style={{
@@ -109,7 +109,7 @@ export function RevisionCard({ project, release, icon, projectPage = false }) {
             marginTop: 18,
           }}
         >
-          {clip(projectPage ? project.blurb : release.title, 125)}
+          {clip(projectPage ? project.blurb : release.title, 150)}
         </div>
       </div>
       <div
@@ -184,13 +184,13 @@ export function RevisionCard({ project, release, icon, projectPage = false }) {
               fontWeight: 700,
               lineHeight: 1.12,
               letterSpacing: '-.025em',
-              height: 65,
+              height: 74,
               overflow: 'hidden',
             }}
           >
             {clip(release?.title ?? project.name, 65)}
           </div>
-          <div style={{ ...column, marginTop: 20, gap: 12 }}>
+          <div style={{ ...column, marginTop: 11, gap: 12 }}>
             {(
               release?.changes ?? [
                 {
@@ -237,20 +237,6 @@ export function RevisionCard({ project, release, icon, projectPage = false }) {
                 </div>
               ))}
           </div>
-        </div>
-        <div
-          style={{
-            display: 'flex',
-            justifyContent: 'space-between',
-            padding: '15px 23px',
-            borderTop: '1px solid #23272a66',
-            ...mono,
-            fontSize: 11,
-            color: '#5f666b',
-          }}
-        >
-          <span>+ ADDED · ~ CHANGED · FIXED</span>
-          <span>NEWEST FIRST ↓</span>
         </div>
       </div>
     </div>
